@@ -1,0 +1,2343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#160b18"
+    >
+
+    <title>
+        A Little Birthday Universe ♡
+    </title>
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND EFFECTS
+    ====================================================== -->
+
+    <div
+        class="background-glow glow-one"
+    ></div>
+
+    <div
+        class="background-glow glow-two"
+    ></div>
+
+    <div
+        class="background-glow glow-three"
+    ></div>
+
+    <div
+        id="starField"
+        class="star-field"
+    ></div>
+
+    <div
+        id="floatingHearts"
+        class="floating-hearts"
+    ></div>
+
+    <div
+        id="sparkleLayer"
+        class="sparkle-layer"
+    ></div>
+
+
+    <!-- =====================================================
+         LOADING SCREEN
+    ====================================================== -->
+
+    <div
+        id="loadingScreen"
+        class="loading-screen"
+    >
+
+        <div class="loading-content">
+
+            <div class="loading-heart">
+                ♡
+            </div>
+
+            <p class="loading-small">
+                SOMETHING SPECIAL IS BEING PREPARED
+            </p>
+
+            <h1>
+                Her Little Universe
+            </h1>
+
+            <div class="loading-line">
+                <span></span>
+            </div>
+
+            <p>
+                just a tiny world made for you...
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         MUSIC
+    ====================================================== -->
+
+    <audio
+        id="backgroundMusic"
+        loop
+        preload="auto"
+    >
+
+        <source
+            src="music/our-song.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+
+    <button
+        id="musicButton"
+        class="music-button"
+        aria-label="Play our song"
+    >
+
+        <span class="music-disc">
+            ♫
+        </span>
+
+        <span
+            id="musicLabel"
+            class="music-label"
+        >
+            Our Song
+        </span>
+
+    </button>
+
+
+    <!-- =====================================================
+         TOP BAR
+    ====================================================== -->
+
+    <header
+        id="topNavigation"
+        class="top-navigation"
+    >
+
+        <div class="brand">
+
+            <span class="brand-heart">
+                ♡
+            </span>
+
+            <div>
+
+                <span class="brand-mini">
+                    A LITTLE WORLD
+                </span>
+
+                <span class="brand-name">
+                    Her Little Universe
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="menuButton"
+            class="menu-button"
+            aria-label="Open menu"
+        >
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </header>
+
+
+    <!-- =====================================================
+         SIDE MENU
+    ====================================================== -->
+
+    <aside
+        id="sideMenu"
+        class="side-menu"
+        aria-hidden="true"
+    >
+
+        <button
+            id="closeMenu"
+            class="close-menu"
+            aria-label="Close menu"
+        >
+            ×
+        </button>
+
+
+        <div class="menu-header">
+
+            <span>
+                YOUR LITTLE UNIVERSE
+            </span>
+
+            <h2>
+                Chapters
+            </h2>
+
+        </div>
+
+
+        <nav class="chapter-navigation">
+
+            <button data-target="homeSection">
+                <b>01</b>
+                Beginning
+            </button>
+
+            <button data-target="journeySection">
+                <b>02</b>
+                8 Days
+            </button>
+
+            <button data-target="giftSection">
+                <b>03</b>
+                Gift Room
+            </button>
+
+            <button data-target="memorySection">
+                <b>04</b>
+                Polaroid Memories
+            </button>
+
+            <button data-target="loveSection">
+                <b>05</b>
+                Little Reasons
+            </button>
+
+            <button data-target="openWhenSection">
+                <b>06</b>
+                Open When...
+            </button>
+
+            <button data-target="rooftopSection">
+                <b>07</b>
+                Birthday Eve
+            </button>
+
+            <button data-target="dinnerSection">
+                <b>08</b>
+                Candlelight Dinner
+            </button>
+
+            <button data-target="cakeSection">
+                <b>09</b>
+                Birthday Cake
+            </button>
+
+            <button data-target="finalSection">
+                <b>10</b>
+                Final Surprise
+            </button>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main id="mainContent">
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section
+            id="homeSection"
+            class="hero-section page-section"
+        >
+
+            <div class="hero-moon"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-eyebrow">
+                    21 DECEMBER — 28 DECEMBER
+                </span>
+
+
+                <div class="hero-symbol">
+                    ♡
+                </div>
+
+
+                <h1 class="hero-title">
+
+                    <span>
+                        Welcome to
+                    </span>
+
+                    <strong>
+                        Her Little Universe
+                    </strong>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Meri motuu, meri betuuu,
+                    meri jaan, meri babuuu...
+                    <br>
+
+                    this little universe has been
+                    waiting for you. ♡
+
+                </p>
+
+
+                <div class="hero-note">
+
+                    <span>
+                        ✦
+                    </span>
+
+                    <p>
+                        8 days.
+                        8 little surprises.
+                        One very special birthday.
+                    </p>
+
+                    <span>
+                        ✦
+                    </span>
+
+                </div>
+
+
+                <button
+                    id="enterUniverseButton"
+                    class="primary-button"
+                >
+
+                    <span>
+                        Enter Your Little Universe
+                    </span>
+
+                    <b>
+                        →
+                    </b>
+
+                </button>
+
+
+                <div class="hero-scroll">
+
+                    <span>
+                        scroll slowly
+                    </span>
+
+                    <span>
+                        ↓
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO LETTER
+        ================================================== -->
+
+        <section
+            id="introSection"
+            class="intro-section page-section"
+        >
+
+            <div class="section-container narrow">
+
+                <span class="eyebrow">
+                    A LITTLE NOTE
+                </span>
+
+                <h2>
+                    For my jaan... ♡
+                </h2>
+
+
+                <div class="intro-letter">
+
+                    <div class="letter-top">
+                        ✦
+                    </div>
+
+
+                    <p>
+                        Meri jaan,
+                    </p>
+
+                    <p>
+                        birthday ek din ka hota hai,
+                        lekin tumhari khushi ke liye
+                        ye little journey poore 8 din chalegi.
+                    </p>
+
+                    <p>
+                        Har din kuch chhota sa,
+                        cute sa aur sirf tumhare liye.
+                    </p>
+
+                    <p>
+                        So don't rush.
+                        Har date ko uske din open karna. 🫶
+                    </p>
+
+
+                    <div class="letter-signature">
+
+                        <span>
+                            always cheering for you,
+                        </span>
+
+                        <strong>
+                            your favourite person ♡
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             COUNTDOWN
+        ================================================== -->
+
+        <section
+            id="countdownSection"
+            class="countdown-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    THE WAIT
+                </span>
+
+                <h2>
+                    Until 28 December...
+                </h2>
+
+                <p class="section-subtitle">
+                    Every second brings us closer. ✨
+                </p>
+
+
+                <div
+                    id="mainCountdown"
+                    class="countdown-grid"
+                >
+
+                    <div class="count-card">
+
+                        <strong id="countDays">
+                            00
+                        </strong>
+
+                        <span>
+                            DAYS
+                        </span>
+
+                    </div>
+
+
+                    <div class="count-card">
+
+                        <strong id="countHours">
+                            00
+                        </strong>
+
+                        <span>
+                            HOURS
+                        </span>
+
+                    </div>
+
+
+                    <div class="count-card">
+
+                        <strong id="countMinutes">
+                            00
+                        </strong>
+
+                        <span>
+                            MINUTES
+                        </span>
+
+                    </div>
+
+
+                    <div class="count-card">
+
+                        <strong id="countSeconds">
+                            00
+                        </strong>
+
+                        <span>
+                            SECONDS
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             DAILY JOURNEY
+        ================================================== -->
+
+        <section
+            id="journeySection"
+            class="journey-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    21 DEC → 28 DEC
+                </span>
+
+                <h2>
+                    Your Birthday Journey
+                </h2>
+
+                <p class="section-subtitle">
+                    Ek-ek din. Ek-ek surprise.
+                    No peeking ahead. ♡
+                </p>
+
+
+                <div class="journey-line"></div>
+
+
+                <div class="journey-list">
+
+
+                    <!-- DAY 01 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="1"
+                        data-date="2026-12-21"
+                    >
+
+                        <div class="journey-date">
+                            21 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            01
+                        </div>
+
+                        <div class="journey-icon">
+                            ✨
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY ONE
+                            </span>
+
+                            <h3>
+                                The Beginning
+                            </h3>
+
+                            <p>
+                                Your little birthday
+                                universe officially begins.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="1"
+                        >
+                            Open ♡
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 02 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="2"
+                        data-date="2026-12-22"
+                    >
+
+                        <div class="journey-date">
+                            22 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            02
+                        </div>
+
+                        <div class="journey-icon">
+                            🍫
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY TWO
+                            </span>
+
+                            <h3>
+                                Something Sweet
+                            </h3>
+
+                            <p>
+                                A little chocolate-sized
+                                surprise for my babuuu.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="2"
+                        >
+                            Locked
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 03 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="3"
+                        data-date="2026-12-23"
+                    >
+
+                        <div class="journey-date">
+                            23 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            03
+                        </div>
+
+                        <div class="journey-icon">
+                            📸
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY THREE
+                            </span>
+
+                            <h3>
+                                Little Memories
+                            </h3>
+
+                            <p>
+                                Five tiny pieces of
+                                favourite memories.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="3"
+                        >
+                            Locked
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 04 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="4"
+                        data-date="2026-12-24"
+                    >
+
+                        <div class="journey-date">
+                            24 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            04
+                        </div>
+
+                        <div class="journey-icon">
+                            🎁
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY FOUR
+                            </span>
+
+                            <h3>
+                                A Little Gift
+                            </h3>
+
+                            <p>
+                                Something wrapped,
+                                just for you.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="4"
+                        >
+                            Locked
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 05 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="5"
+                        data-date="2026-12-25"
+                    >
+
+                        <div class="journey-date">
+                            25 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            05
+                        </div>
+
+                        <div class="journey-icon">
+                            💗
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY FIVE
+                            </span>
+
+                            <h3>
+                                Why You're Special
+                            </h3>
+
+                            <p>
+                                Little reasons,
+                                one after another.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="5"
+                        >
+                            Locked
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 06 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="6"
+                        data-date="2026-12-26"
+                    >
+
+                        <div class="journey-date">
+                            26 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            06
+                        </div>
+
+                        <div class="journey-icon">
+                            💌
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY SIX
+                            </span>
+
+                            <h3>
+                                Open When...
+                            </h3>
+
+                            <p>
+                                Tiny letters for
+                                different little moments.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="6"
+                        >
+                            Locked
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 07 -->
+
+                    <article
+                        class="journey-card"
+                        data-day="7"
+                        data-date="2026-12-27"
+                    >
+
+                        <div class="journey-date">
+                            27 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            07
+                        </div>
+
+                        <div class="journey-icon">
+                            🌙
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY SEVEN
+                            </span>
+
+                            <h3>
+                                Birthday Eve
+                            </h3>
+
+                            <p>
+                                One last night before
+                                your special day.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="7"
+                        >
+                            Locked
+                        </button>
+
+                    </article>
+
+
+                    <!-- DAY 08 -->
+
+                    <article
+                        class="journey-card birthday-journey-card"
+                        data-day="8"
+                        data-date="2026-12-28"
+                    >
+
+                        <div class="journey-date">
+                            28 DEC
+                        </div>
+
+                        <div class="journey-number">
+                            08
+                        </div>
+
+                        <div class="journey-icon">
+                            🎂
+                        </div>
+
+                        <div class="journey-info">
+
+                            <span>
+                                DAY EIGHT • BIRTHDAY
+                            </span>
+
+                            <h3>
+                                YOUR DAY
+                            </h3>
+
+                            <p>
+                                Cake, candles, wishes,
+                                gifts and everything.
+                            </p>
+
+                        </div>
+
+                        <button
+                            class="journey-open"
+                            data-day="8"
+                        >
+                            🔒 12 AM
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             GIFT ROOM
+        ================================================== -->
+
+        <section
+            id="giftSection"
+            class="gift-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    LITTLE PRESENTS
+                </span>
+
+                <h2>
+                    The Gift Room 🎁
+                </h2>
+
+                <p class="section-subtitle">
+                    Some gifts are wrapped.
+                    Some are made of words.
+                </p>
+
+
+                <div class="gift-room">
+
+
+                    <button
+                        class="gift-box"
+                        data-gift="1"
+                    >
+
+                        <span class="gift-top">
+                            🎀
+                        </span>
+
+                        <span class="gift-emoji">
+                            🎁
+                        </span>
+
+                        <small>
+                            little one
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="gift-box"
+                        data-gift="2"
+                    >
+
+                        <span class="gift-top">
+                            ✨
+                        </span>
+
+                        <span class="gift-emoji">
+                            🎁
+                        </span>
+
+                        <small>
+                            for my jaan
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="gift-box"
+                        data-gift="3"
+                    >
+
+                        <span class="gift-top">
+                            💗
+                        </span>
+
+                        <span class="gift-emoji">
+                            🎁
+                        </span>
+
+                        <small>
+                            from the heart
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="gift-box mystery-gift"
+                        data-gift="secret"
+                    >
+
+                        <span class="gift-top">
+                            ?
+                        </span>
+
+                        <span class="gift-emoji">
+                            🔐
+                        </span>
+
+                        <small>
+                            secret
+                        </small>
+
+                    </button>
+
+                </div>
+
+
+                <p class="gift-hint">
+                    tap a box and see what happens ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             POLAROID MEMORIES
+        ================================================== -->
+
+        <section
+            id="memorySection"
+            class="memory-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    FIVE LITTLE MOMENTS
+                </span>
+
+                <h2>
+                    Our Polaroid Wall 📸
+                </h2>
+
+                <p class="section-subtitle">
+                    Five photos.
+                    Five tiny pieces of happiness.
+                </p>
+
+
+                <div class="polaroid-wall">
+
+
+                    <article
+                        class="polaroid polaroid-one memory-card"
+                    >
+
+                        <div class="polaroid-image">
+
+                            <img
+                                src="images/photo1.jpg"
+                                alt="Memory 1"
+                            >
+
+                        </div>
+
+                        <div class="polaroid-caption">
+                            meri jaan ♡
+                        </div>
+
+                    </article>
+
+
+                    <article
+                        class="polaroid polaroid-two memory-card"
+                    >
+
+                        <div class="polaroid-image">
+
+                            <img
+                                src="images/photo2.jpg"
+                                alt="Memory 2"
+                            >
+
+                        </div>
+
+                        <div class="polaroid-caption">
+                            meri motuu 🫶
+                        </div>
+
+                    </article>
+
+
+                    <article
+                        class="polaroid polaroid-three memory-card"
+                    >
+
+                        <div class="polaroid-image">
+
+                            <img
+                                src="images/photo3.jpg"
+                                alt="Memory 3"
+                            >
+
+                        </div>
+
+                        <div class="polaroid-caption">
+                            meri betuuu ✨
+                        </div>
+
+                    </article>
+
+
+                    <article
+                        class="polaroid polaroid-four memory-card"
+                    >
+
+                        <div class="polaroid-image">
+
+                            <img
+                                src="images/photo4.jpg"
+                                alt="Memory 4"
+                            >
+
+                        </div>
+
+                        <div class="polaroid-caption">
+                            meri babuuu 💗
+                        </div>
+
+                    </article>
+
+
+                    <article
+                        class="polaroid polaroid-five memory-card"
+                    >
+
+                        <div class="polaroid-image">
+
+                            <img
+                                src="images/photo5.jpg"
+                                alt="Memory 5"
+                            >
+
+                        </div>
+
+                        <div class="polaroid-caption">
+                            my favourite human ♡
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LITTLE REASONS
+        ================================================== -->
+
+        <section
+            id="loveSection"
+            class="love-section page-section"
+        >
+
+            <div class="section-container narrow">
+
+                <span class="eyebrow">
+                    JUST BECAUSE
+                </span>
+
+                <h2>
+                    A Thousand Little Reasons 💗
+                </h2>
+
+                <p class="section-subtitle">
+                    Tap the heart.
+                    I'll give you one more reason.
+                </p>
+
+
+                <button
+                    id="bigHeart"
+                    class="big-heart"
+                >
+                    ♡
+                </button>
+
+
+                <div
+                    id="loveMessage"
+                    class="love-message"
+                >
+                    Tap me, meri jaan...
+                </div>
+
+
+                <button
+                    id="anotherReasonButton"
+                    class="secondary-button"
+                >
+                    One More Reason ✦
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             OPEN WHEN
+        ================================================== -->
+
+        <section
+            id="openWhenSection"
+            class="open-when-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    FOR DIFFERENT LITTLE DAYS
+                </span>
+
+                <h2>
+                    Open When... 💌
+                </h2>
+
+                <p class="section-subtitle">
+                    Pick the envelope that feels right.
+                </p>
+
+
+                <div class="envelope-grid">
+
+
+                    <button
+                        class="envelope-card"
+                        data-letter="sad"
+                    >
+
+                        <span>
+                            💌
+                        </span>
+
+                        <strong>
+                            You're Sad
+                        </strong>
+
+                        <small>
+                            open gently
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="envelope-card"
+                        data-letter="miss"
+                    >
+
+                        <span>
+                            💌
+                        </span>
+
+                        <strong>
+                            You Miss Me
+                        </strong>
+
+                        <small>
+                            open this
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="envelope-card"
+                        data-letter="hug"
+                    >
+
+                        <span>
+                            🫂
+                        </span>
+
+                        <strong>
+                            Need A Hug
+                        </strong>
+
+                        <small>
+                            big one inside
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="envelope-card"
+                        data-letter="smile"
+                    >
+
+                        <span>
+                            💗
+                        </span>
+
+                        <strong>
+                            Need A Smile
+                        </strong>
+
+                        <small>
+                            no serious faces
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="envelope-card"
+                        data-letter="motivation"
+                    >
+
+                        <span>
+                            ✨
+                        </span>
+
+                        <strong>
+                            Need Motivation
+                        </strong>
+
+                        <small>
+                            you got this
+                        </small>
+
+                    </button>
+
+
+                    <button
+                        class="envelope-card"
+                        data-letter="love"
+                    >
+
+                        <span>
+                            ❤️
+                        </span>
+
+                        <strong>
+                            Need Love
+                        </strong>
+
+                        <small>
+                            little reminder
+                        </small>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CHOCOLATE CORNER
+        ================================================== -->
+
+        <section
+            id="chocolateSection"
+            class="chocolate-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    SOMETHING SWEET
+                </span>
+
+                <h2>
+                    Chocolate Corner 🍫
+                </h2>
+
+                <p class="section-subtitle">
+                    One is never enough.
+                </p>
+
+
+                <div class="chocolate-row">
+
+                    <button
+                        class="chocolate-piece"
+                        data-chocolate="1"
+                    >
+                        🍫
+                    </button>
+
+                    <button
+                        class="chocolate-piece"
+                        data-chocolate="2"
+                    >
+                        🍫
+                    </button>
+
+                    <button
+                        class="chocolate-piece"
+                        data-chocolate="3"
+                    >
+                        🍫
+                    </button>
+
+                    <button
+                        class="chocolate-piece"
+                        data-chocolate="4"
+                    >
+                        🍫
+                    </button>
+
+                    <button
+                        class="chocolate-piece"
+                        data-chocolate="5"
+                    >
+                        🍫
+                    </button>
+
+                </div>
+
+
+                <button
+                    id="anotherChocolateButton"
+                    class="secondary-button"
+                >
+                    Emergency Chocolate 🍫
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             ROSE GARDEN
+        ================================================== -->
+
+        <section
+            id="roseSection"
+            class="rose-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    A LITTLE GARDEN
+                </span>
+
+                <h2>
+                    Pick A Rose 🌹
+                </h2>
+
+                <p class="section-subtitle">
+                    One of them has a secret.
+                </p>
+
+
+                <div class="rose-garden">
+
+                    <button
+                        class="rose"
+                        data-rose="1"
+                    >
+                        🌹
+                    </button>
+
+                    <button
+                        class="rose"
+                        data-rose="2"
+                    >
+                        🌹
+                    </button>
+
+                    <button
+                        class="rose"
+                        data-rose="3"
+                    >
+                        🌹
+                    </button>
+
+                    <button
+                        class="rose"
+                        data-rose="4"
+                    >
+                        🌹
+                    </button>
+
+                    <button
+                        class="rose"
+                        data-rose="5"
+                    >
+                        🌹
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="roseMessage"
+                    class="rose-message"
+                >
+                    choose one ♡
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BIRTHDAY EVE / ROOFTOP
+        ================================================== -->
+
+        <section
+            id="rooftopSection"
+            class="rooftop-section page-section"
+        >
+
+            <div class="rooftop-stars"></div>
+
+
+            <div class="section-container rooftop-content">
+
+                <span class="eyebrow">
+                    27 DECEMBER • BIRTHDAY EVE
+                </span>
+
+                <h2>
+                    One More Sleep... 🌙
+                </h2>
+
+                <p>
+                    Bas ek raat aur, meri babuuu.
+                    Kal poora din tumhara.
+                </p>
+
+
+                <div class="midnight-countdown">
+
+                    <div>
+
+                        <strong id="midnightHours">
+                            00
+                        </strong>
+
+                        <span>
+                            HOURS
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="midnightMinutes">
+                            00
+                        </strong>
+
+                        <span>
+                            MINUTES
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="midnightSeconds">
+                            00
+                        </strong>
+
+                        <span>
+                            SECONDS
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="midnightGift"
+                    class="primary-button"
+                >
+                    Open Midnight Surprise 🌙
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CANDLELIGHT DINNER
+        ================================================== -->
+
+        <section
+            id="dinnerSection"
+            class="dinner-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    YOUR SPECIAL EVENING
+                </span>
+
+                <h2>
+                    Candlelight Dinner 🕯️
+                </h2>
+
+                <p class="section-subtitle">
+                    Pick tonight's little menu.
+                </p>
+
+
+                <div class="dinner-table">
+
+                    <div class="dinner-candle">
+                        🕯️
+                    </div>
+
+                    <div class="dinner-heart">
+                        ♡
+                    </div>
+
+
+                    <div class="food-options">
+
+
+                        <button
+                            class="food-option"
+                            data-food="pasta"
+                        >
+
+                            <span>
+                                🍝
+                            </span>
+
+                            <strong>
+                                Pasta
+                            </strong>
+
+                        </button>
+
+
+                        <button
+                            class="food-option"
+                            data-food="pizza"
+                        >
+
+                            <span>
+                                🍕
+                            </span>
+
+                            <strong>
+                                Pizza
+                            </strong>
+
+                        </button>
+
+
+                        <button
+                            class="food-option"
+                            data-food="dessert"
+                        >
+
+                            <span>
+                                🍰
+                            </span>
+
+                            <strong>
+                                Dessert
+                            </strong>
+
+                        </button>
+
+
+                        <button
+                            class="food-option"
+                            data-food="chocolate"
+                        >
+
+                            <span>
+                                🍫
+                            </span>
+
+                            <strong>
+                                Chocolate
+                            </strong>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CAKE
+        ================================================== -->
+
+        <section
+            id="cakeSection"
+            class="cake-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    FINALLY...
+                </span>
+
+                <h2>
+                    Make A Wish 🎂
+                </h2>
+
+                <p class="section-subtitle">
+                    Close your eyes,
+                    make your wish,
+                    then blow the candles.
+                </p>
+
+
+                <div class="birthday-cake">
+
+                    <div class="cake-candles">
+
+                        <span class="cake-flame">
+                            🔥
+                        </span>
+
+                        <span class="cake-flame">
+                            🔥
+                        </span>
+
+                        <span class="cake-flame">
+                            🔥
+                        </span>
+
+                    </div>
+
+
+                    <div class="cake-top">
+                        ♡
+                    </div>
+
+                    <div class="cake-body">
+                        🎂
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="blowCandlesButton"
+                    class="primary-button"
+                >
+                    Blow The Candles ✨
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BALLOON GAME
+        ================================================== -->
+
+        <section
+            id="balloonSection"
+            class="balloon-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    ONE LAST GAME
+                </span>
+
+                <h2>
+                    Pop The Balloons 🎈
+                </h2>
+
+                <p class="section-subtitle">
+                    There is one special balloon.
+                    Find it.
+                </p>
+
+
+                <div class="balloon-area">
+
+                    <button
+                        class="game-balloon"
+                    >
+                        🎈
+                    </button>
+
+                    <button
+                        class="game-balloon"
+                    >
+                        🎈
+                    </button>
+
+                    <button
+                        class="game-balloon special-game-balloon"
+                    >
+                        🎈
+                    </button>
+
+                    <button
+                        class="game-balloon"
+                    >
+                        🎈
+                    </button>
+
+                    <button
+                        class="game-balloon"
+                    >
+                        🎈
+                    </button>
+
+                    <button
+                        class="game-balloon"
+                    >
+                        🎈
+                    </button>
+
+                </div>
+
+
+                <p
+                    id="balloonScore"
+                    class="balloon-score"
+                >
+                    Balloons popped: 0
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LOVE WHEEL
+        ================================================== -->
+
+        <section
+            id="wheelSection"
+            class="wheel-section page-section"
+        >
+
+            <div class="section-container">
+
+                <span class="eyebrow">
+                    RANDOM LITTLE SURPRISE
+                </span>
+
+                <h2>
+                    Spin The Love Wheel 🎡
+                </h2>
+
+
+                <div
+                    id="loveWheel"
+                    class="love-wheel"
+                >
+
+                    <span>
+                        💗
+                    </span>
+
+                </div>
+
+
+                <button
+                    id="spinWheelButton"
+                    class="primary-button"
+                >
+                    Spin It ✨
+                </button>
+
+
+                <div
+                    id="wheelResult"
+                    class="wheel-result"
+                >
+                    Your surprise is waiting...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             TIME CAPSULE
+        ================================================== -->
+
+        <section
+            id="capsuleSection"
+            class="capsule-section page-section"
+        >
+
+            <div class="section-container narrow">
+
+                <span class="eyebrow">
+                    SAVE THIS MOMENT
+                </span>
+
+                <h2>
+                    Birthday Time Capsule ⏳
+                </h2>
+
+                <p class="section-subtitle">
+                    A tiny message to keep with you.
+                </p>
+
+
+                <button
+                    id="openCapsuleButton"
+                    class="capsule"
+                >
+
+                    <span>
+                        ⏳
+                    </span>
+
+                    <strong>
+                        Open Capsule
+                    </strong>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FINAL SURPRISE
+        ================================================== -->
+
+        <section
+            id="finalSection"
+            class="final-section page-section"
+        >
+
+            <div class="final-glow"></div>
+
+
+            <div class="section-container narrow">
+
+                <span class="eyebrow">
+                    THE FINAL CHAPTER
+                </span>
+
+
+                <div
+                    id="secretHeart"
+                    class="secret-heart"
+                >
+                    ♥
+                </div>
+
+
+                <h2>
+                    Happy Birthday,
+                    Meri Jaan. 🎂
+                </h2>
+
+
+                <div class="final-letter">
+
+                    <p>
+                        Meri motuu,
+                    </p>
+
+                    <p>
+                        Meri betuuu,
+                        meri jaan,
+                        meri babuuu...
+                    </p>
+
+                    <p>
+                        I hope jab tum ye little
+                        universe dekho, tumhe
+                        ek baar bhi lage ki
+                        someone really wanted
+                        to make your day special.
+                    </p>
+
+                    <p>
+                        Ye website bas ek website
+                        nahi hai.
+                        Ye chhote-chhote moments,
+                        cute surprises aur
+                        bahut saari happiness
+                        ka little collection hai.
+                    </p>
+
+                    <p>
+                        Keep smiling, meri janu.
+                        You deserve beautiful
+                        moments. ♡
+                    </p>
+
+
+                    <div class="final-signature">
+                        made specially for you ♡
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="replayButton"
+                    class="secondary-button"
+                >
+                    Replay From Beginning ↺
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         GLOBAL MODAL
+    ====================================================== -->
+
+    <div
+        id="globalModal"
+        class="modal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-content">
+
+            <button
+                id="modalClose"
+                class="modal-close"
+            >
+                ×
+            </button>
+
+
+            <div
+                id="modalIcon"
+                class="modal-icon"
+            >
+                ♡
+            </div>
+
+
+            <h2 id="modalTitle">
+                A Little Surprise
+            </h2>
+
+
+            <div
+                id="modalMessage"
+                class="modal-message"
+            >
+                Something special for you.
+            </div>
+
+
+            <button
+                id="modalAction"
+                class="primary-button"
+            >
+                Keep It ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         GIFT MODAL
+    ====================================================== -->
+
+    <div
+        id="giftModal"
+        class="modal gift-modal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-content">
+
+            <button
+                id="giftModalClose"
+                class="modal-close"
+            >
+                ×
+            </button>
+
+
+            <div
+                id="openedGift"
+                class="opened-gift"
+            >
+                🎁
+            </div>
+
+
+            <h2 id="giftModalTitle">
+                Your Gift
+            </h2>
+
+
+            <div
+                id="giftModalText"
+                class="modal-message"
+            >
+                Something special.
+            </div>
+
+
+            <button
+                id="giftModalButton"
+                class="primary-button"
+            >
+                Keep It ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         LETTER MODAL
+    ====================================================== -->
+
+    <div
+        id="letterModal"
+        class="modal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-content letter-modal-content">
+
+            <button
+                id="letterModalClose"
+                class="modal-close"
+            >
+                ×
+            </button>
+
+
+            <div class="modal-icon">
+                💌
+            </div>
+
+
+            <h2 id="letterModalTitle">
+                Open When...
+            </h2>
+
+
+            <div
+                id="letterModalText"
+                class="modal-message"
+            >
+                Your little letter is here.
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         MIDNIGHT OVERLAY
+    ====================================================== -->
+
+    <div
+        id="midnightOverlay"
+        class="midnight-overlay"
+        aria-hidden="true"
+    >
+
+        <div class="midnight-content">
+
+            <span class="midnight-label">
+                THE WAIT IS OVER
+            </span>
+
+
+            <div
+                id="midnightNumber"
+                class="midnight-number"
+            >
+                3
+            </div>
+
+
+            <h1 id="midnightTitle">
+                Something magical is about to begin...
+            </h1>
+
+
+            <p id="midnightSubtitle">
+                Stay here. ♡
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         EFFECT CONTAINERS
+    ====================================================== -->
+
+    <div
+        id="confettiContainer"
+        class="confetti-container"
+    ></div>
+
+
+    <div
+        id="fireworkContainer"
+        class="firework-container"
+    ></div>
+
+
+    <div
+        id="shootingStars"
+        class="shooting-stars"
+    ></div>
+
+
+    <div
+        id="toastMessage"
+        class="toast-message"
+    >
+        A little surprise ✨
+    </div>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-symbol">
+            ♡
+        </div>
+
+        <p>
+            A tiny universe made for a very special girl.
+        </p>
+
+        <span>
+            21 DEC — 28 DEC • 2026
+        </span>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
